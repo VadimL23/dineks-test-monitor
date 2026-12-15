@@ -1,0 +1,23 @@
+services:
+  tender-monitor:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+    environment:
+      DATABASE_PATH: /data/tenders.sqlite3
+      MAX_CA_BUNDLE: /etc/ssl/certs/ca-certificates.crt
+    volumes:
+      - tender-data:/data
+      - /etc/ssl/certs/ca-certificates.crt:/etc/ssl/certs/ca-certificates.crt:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-m", "src.monitor", "status"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  tender-data:

@@ -1,0 +1,240 @@
+{
+  "tenders": [
+    {
+      "tender": {
+        "id": 64489,
+        "cargo_type_id": 59,
+        "cargo_type_name": "керамогранит, сухие строительные смеси",
+        "trips": [
+          {
+            "trucks": [
+              {
+                "loading_capacity": 20,
+                "car_types": "129"
+              }
+            ],
+            "routes": [
+              {
+                "from_city_id": 1,
+                "from_region_id": 153,
+                "from_country_id": 1,
+                "to_city_id": 200,
+                "to_region_id": 7,
+                "to_country_id": 1,
+                "distance": 100,
+                "number_of_trucks": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tender": {
+        "id": 64467,
+        "cargo_type_id": 59,
+        "cargo_type_name": "груз",
+        "trips": [
+          {
+            "trucks": [
+              {
+                "loading_capacity": 20,
+                "car_types": "128"
+              }
+            ],
+            "routes": [
+              {
+                "from_country_id": 10,
+                "to_country_id": 10,
+                "distance": 100,
+                "number_of_trucks": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tender": {
+        "id": 57949,
+        "cargo_type_id": 106,
+        "cargo_type_name": "Люди",
+        "trips": [
+          {
+            "trucks": [
+              {
+                "loading_capacity": 1,
+                "car_types": "32"
+              }
+            ],
+            "routes": [
+              {
+                "from_country_id": 1,
+                "to_country_id": 1,
+                "distance": 0,
+                "number_of_trucks": 1000
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tender": {
+        "id": 61474,
+        "cargo_type_id": 59,
+        "cargo_type_name": "пассажирские перевозки",
+        "trips": [
+          {
+            "trucks": [
+              {
+                "loading_capacity": 1,
+                "car_types": "16384"
+              }
+            ],
+            "routes": [
+              {
+                "from_country_id": 1,
+                "to_country_id": 1,
+                "distance": 100,
+                "number_of_trucks": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tender": {
+        "id": 64451,
+        "cargo_type_id": 2,
+        "cargo_type_name": "Алкогольные напитки",
+        "contract_volume": 600,
+        "contract_volume_unit_id": 1,
+        "intensity_min": 10,
+        "intensity_max": 20,
+        "intensity_period_id": 1,
+        "cashless_with_vat": 24400000,
+        "cashless_without_vat": 20000000,
+        "phases": [
+          {
+            "phase_type": 0,
+            "start_date": "2026-12-12T19:00:00+03:00",
+            "end_date": "2026-12-16T14:00:00+03:00"
+          },
+          {
+            "phase_type": 1,
+            "start_date": "2027-01-13T00:00:00+03:00",
+            "end_date": "2027-02-13T00:00:00+03:00"
+          },
+          {
+            "phase_type": 2,
+            "start_date": "2026-12-16T15:00:00+03:00",
+            "end_date": "2026-12-17T16:00:00+03:00"
+          }
+        ],
+        "trips": [
+          {
+            "trucks": [
+              {
+                "loading_capacity": 20,
+                "car_types": "8"
+              }
+            ],
+            "routes": [
+              {
+                "from_city_id": 13,
+                "to_city_id": 116,
+                "distance": 940,
+                "starting_bet_for_truck": 33000,
+                "number_of_trucks": 5
+              },
+              {
+                "from_city_id": 13,
+                "to_city_id": 170,
+                "distance": 232,
+                "starting_bet_for_truck": 33000,
+                "number_of_trucks": 5
+              },
+              {
+                "from_city_id": 13,
+                "to_city_id": 60,
+                "distance": 1850,
+                "starting_bet_for_truck": 99000,
+                "number_of_trucks": 5
+              },
+              {
+                "from_city_id": 13,
+                "to_city_id": 270,
+                "distance": 1813,
+                "starting_bet_for_truck": 99000,
+                "number_of_trucks": 5
+              },
+              {
+                "from_city_id": 60,
+                "to_city_id": 13,
+                "distance": 1845,
+                "starting_bet_for_truck": 99000,
+                "number_of_trucks": 5
+              },
+              {
+                "from_city_id": 270,
+                "to_city_id": 13,
+                "distance": 1812,
+                "starting_bet_for_truck": 99000,
+                "number_of_trucks": 5
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tender": {
+        "id": 64417,
+        "cargo_type_id": 59,
+        "cargo_type_name": "Снег",
+        "contract_volume": 10,
+        "contract_volume_unit_id": 1,
+        "intensity_min": 1,
+        "intensity_period_id": 1,
+        "cashless_without_vat": 35000,
+        "phases": [
+          {
+            "phase_type": 0,
+            "start_date": "2026-12-11T09:00:00+03:00",
+            "end_date": "2026-12-18T17:00:00+03:00"
+          },
+          {
+            "phase_type": 1,
+            "start_date": "2027-01-01T00:00:00+03:00",
+            "end_date": "2027-03-31T00:00:00+03:00"
+          },
+          {
+            "phase_type": 2,
+            "start_date": "2026-12-25T09:00:00+03:00",
+            "end_date": "2026-12-30T16:00:00+03:00"
+          }
+        ],
+        "trips": [
+          {
+            "trucks": [
+              {
+                "loading_capacity": 1,
+                "car_types": "256"
+              }
+            ],
+            "routes": [
+              {
+                "from_city_id": 221,
+                "to_city_id": 221,
+                "distance": 0,
+                "number_of_trucks": 10
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

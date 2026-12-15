@@ -1,0 +1,20 @@
+{
+  "database": "tenders.sqlite3",
+  "poll_interval_seconds": 120,
+  "source_timeout_seconds": 30,
+  "source_page_size": 200,
+  "source_request_interval_seconds": 60,
+  "filters": {
+    "countries": [1],
+    "regions": [],
+    "min_loading_capacity_t": 0,
+    "max_loading_capacity_t": null,
+    "allowed_car_types": null,
+    "reject_passengers": true
+  },
+  "max": {
+    "api_base_url": "https://platform-api2.max.ru",
+    "chat_id": null
+  }
+}
+
